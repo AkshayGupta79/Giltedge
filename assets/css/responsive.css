@@ -1,0 +1,204 @@
+/* ==========================================================================
+   GILT EDGE ARCHITECTS — RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+
+/* Extra Large Screens (1400px+) */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+/* Large Screens (992px to 1199px) */
+@media (max-width: 1199px) {
+    .hero-headline {
+        font-size: 4.8rem;
+    }
+    
+    .section-title {
+        font-size: 3.2rem;
+    }
+
+    .service-image-container {
+        min-height: 420px;
+    }
+}
+
+/* Medium Screens / Tablets (768px to 991px) */
+@media (max-width: 991px) {
+    .site-header {
+        padding: 16px 0;
+    }
+
+    .mobile-nav-toggle {
+        display: flex;
+    }
+
+    .desktop-nav-menu,
+    .desktop-cta {
+        display: none !important;
+    }
+
+    .hero-section {
+        min-height: 82vh;
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .hero-headline {
+        font-size: 3.6rem;
+    }
+
+    .service-chapter {
+        margin-bottom: 60px;
+    }
+
+    .service-image-container {
+        min-height: 360px;
+        margin-bottom: 40px;
+    }
+
+    .gallery-image-wrapper,
+    .gallery-card.tall .gallery-image-wrapper {
+        height: 380px;
+    }
+
+    .partner-card {
+        margin-bottom: 20px;
+    }
+
+    .testimonial-card {
+        padding: 32px;
+    }
+
+    .site-footer {
+        padding-top: 70px;
+    }
+
+    .service-mini-stats {
+        padding: 14px 16px;
+    }
+
+    .mini-stat-value {
+        font-size: 1.35rem;
+    }
+
+    .mini-stat-label {
+        font-size: 0.65rem;
+    }
+}
+
+/* Small Screens / Mobile (576px to 767px) */
+@media (max-width: 767px) {
+    .hero-headline {
+        font-size: 2.8rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 2.4rem;
+    }
+
+    .services-section,
+    .gallery-section,
+    .testimonials-section {
+        padding: var(--section-padding-mobile);
+    }
+
+    .service-item-left {
+        gap: 12px;
+    }
+
+    .service-title {
+        font-size: 1.3rem;
+    }
+
+    .service-item-body {
+        padding-left: 28px;
+    }
+
+    .service-mini-stats {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .mini-stat-divider {
+        width: 60%;
+        height: 1px;
+    }
+
+    .service-icon-box {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+        font-size: 0.75rem;
+        border-radius: 8px;
+    }
+
+    .service-image-badge {
+        padding: 8px 12px;
+        font-size: 0.6rem;
+        bottom: 12px;
+        left: 12px;
+    }
+
+    .gallery-overlay {
+        padding: 20px;
+    }
+
+    .gallery-title {
+        font-size: 1.45rem;
+    }
+
+    .floating-action-btn {
+        width: 50px;
+        height: 50px;
+        bottom: 24px;
+        right: 24px;
+        font-size: 1.15rem;
+    }
+
+    .fab-tooltip {
+        display: none;
+    }
+}
+
+/* Extra Small Mobile (Below 576px) */
+@media (max-width: 575px) {
+    .hero-headline {
+        font-size: 2.3rem;
+    }
+
+    .btn-premium {
+        width: 100%;
+        padding: 14px 20px;
+    }
+
+    .hero-badge-item {
+        padding: 12px 18px;
+    }
+
+    .hero-badge-number {
+        font-size: 1.8rem;
+    }
+
+    .testimonial-card {
+        padding: 24px;
+    }
+
+    .quote-icon {
+        font-size: 2.5rem;
+    }
+
+    .testimonial-quote {
+        font-size: 1.15rem;
+    }
+
+    .brand-text {
+        font-size: 1.4rem;
+    }
+}

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /project-adr/
+Disallow: /*.sql$
+
+# XML Sitemap Location
+Sitemap: https://www.giltedgearchitects.com/sitemap.xml
+Sitemap: /sitemap.xml

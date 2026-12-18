@@ -1,0 +1,9 @@
+# Environment & Secrets
+.env
+
+# macOS Finder metadata
+.DS_Store
+*/.DS_Store
+
+# Local backup / deployment archives
+*.zip
